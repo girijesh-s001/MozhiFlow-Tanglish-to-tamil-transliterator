@@ -1,0 +1,13 @@
+{
+  "embedding_dim": 128,
+  "hidden_dim": 256,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "src_vocab_size": 29,
+  "tgt_vocab_size": 48,
+  "max_seq_len": 60,
+  "best_dev_loss": 2.7165520638227463,
+  "test_word_accuracy": 0.001,
+  "num_epochs_trained": 5,
+  "device_trained_on": "cpu"
+}
