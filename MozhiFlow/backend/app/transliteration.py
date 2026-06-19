@@ -45,12 +45,16 @@ CONSONANTS = {
     "gh": "க",
     "ph": "ப",
     "bh": "ப",
+    "ng": "ங",  # ng sound
+    "nh": "ண",   # retroflex n
+    "rh": "ற",   # hard r
     "k": "க",
     "g": "க",
+    "c": "ச",   # c as ch sound
     "s": "ச",
     "t": "ட",
     "d": "ட",
-    "n": "ன", # default alveolar n
+    "n": "ன",   # default alveolar n
     "p": "ப",
     "b": "ப",
     "m": "ம",
@@ -62,6 +66,8 @@ CONSONANTS = {
     "z": "ஸ",
     "j": "ஜ",
     "h": "ஹ",
+    "q": "கு",  # q as ku
+    "x": "க்ஸ", # x as ksha
 }
 
 # Pulli / Virama (dot over consonant to make it pure)
