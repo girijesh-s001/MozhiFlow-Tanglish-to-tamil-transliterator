@@ -1,0 +1,33 @@
+name: mozhiflow
+description: A new Flutter Tanglish to Tamil transliteration project.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP requests
+  http: ^1.2.0
+
+  # Local token/user caching
+  shared_preferences: ^2.2.0
+
+  # Image selection and camera capturing
+  image_picker: ^1.0.7
+
+  # Temporary directory path access for downloading output files
+  path_provider: ^2.1.2
+
+  # Modern visual icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
